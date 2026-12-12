@@ -48,3 +48,5 @@ WHERE name IN ('xp_cmdshell','Ole Automation Procedures','clr enabled','Ad Hoc D
 
 ---
 Source: [https://techbytes.cloud/sql-server-hardening-checklist/](https://techbytes.cloud/sql-server-hardening-checklist/) - TechBytes, tested IT how-tos.
+
+New how-to videos every week: [subscribe to TechBytes on YouTube](https://www.youtube.com/@techbytes-cloud?sub_confirmation=1).

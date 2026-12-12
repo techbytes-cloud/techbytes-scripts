@@ -125,3 +125,5 @@ sudo lynis audit system
 
 ---
 Source: [https://techbytes.cloud/linux-server-hardening-checklist/](https://techbytes.cloud/linux-server-hardening-checklist/) - TechBytes, tested IT how-tos.
+
+New how-to videos every week: [subscribe to TechBytes on YouTube](https://www.youtube.com/@techbytes-cloud?sub_confirmation=1).

@@ -3,6 +3,8 @@
 Commands and config from our guide: **[SSL Certificates Explained: How They Work, CAs, Keys, Formats and the 47-Day Change](https://techbytes.cloud/ssl-certificates-explained/)**.
 The guide explains when and why to run each one. Read it before running anything on a production system.
 
+**Video walkthrough:** [watch this guide on YouTube](https://www.youtube.com/watch?v=DbRG1FUmRVQ)
+
 ## The CSR
 
 ```bash
@@ -41,3 +43,5 @@ Get-ChildItem Cert:\LocalMachine\My | Select-Object Subject, NotAfter, Thumbprin
 
 ---
 Source: [https://techbytes.cloud/ssl-certificates-explained/](https://techbytes.cloud/ssl-certificates-explained/) - TechBytes, tested IT how-tos.
+
+New how-to videos every week: [subscribe to TechBytes on YouTube](https://www.youtube.com/@techbytes-cloud?sub_confirmation=1).

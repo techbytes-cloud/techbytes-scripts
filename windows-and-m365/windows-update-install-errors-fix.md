@@ -28,3 +28,5 @@ wusa /uninstall /kb:5132043
 
 ---
 Source: [https://techbytes.cloud/windows-update-install-errors-fix/](https://techbytes.cloud/windows-update-install-errors-fix/) - TechBytes, tested IT how-tos.
+
+New how-to videos every week: [subscribe to TechBytes on YouTube](https://www.youtube.com/@techbytes-cloud?sub_confirmation=1).

@@ -53,3 +53,5 @@ sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder
 
 ---
 Source: [https://techbytes.cloud/connected-but-no-internet-dns-fix/](https://techbytes.cloud/connected-but-no-internet-dns-fix/) - TechBytes, tested IT how-tos.
+
+New how-to videos every week: [subscribe to TechBytes on YouTube](https://www.youtube.com/@techbytes-cloud?sub_confirmation=1).

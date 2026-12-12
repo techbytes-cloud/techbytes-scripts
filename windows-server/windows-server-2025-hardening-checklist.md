@@ -88,3 +88,5 @@ auditpol /get /category:*
 
 ---
 Source: [https://techbytes.cloud/windows-server-2025-hardening-checklist/](https://techbytes.cloud/windows-server-2025-hardening-checklist/) - TechBytes, tested IT how-tos.
+
+New how-to videos every week: [subscribe to TechBytes on YouTube](https://www.youtube.com/@techbytes-cloud?sub_confirmation=1).

@@ -3,6 +3,8 @@
 Commands and config from our guide: **[Active Directory Security Checklist for Small Businesses (20 Checks)](https://techbytes.cloud/active-directory-security-checklist/)**.
 The guide explains when and why to run each one. Read it before running anything on a production system.
 
+**Video walkthrough:** [watch this guide on YouTube](https://www.youtube.com/watch?v=6Phc94iwhZ4)
+
 ## 1. Keep Domain Admins small
 
 ```powershell
@@ -47,3 +49,5 @@ Get-Service Spooler -ComputerName DC01
 
 ---
 Source: [https://techbytes.cloud/active-directory-security-checklist/](https://techbytes.cloud/active-directory-security-checklist/) - TechBytes, tested IT how-tos.
+
+New how-to videos every week: [subscribe to TechBytes on YouTube](https://www.youtube.com/@techbytes-cloud?sub_confirmation=1).

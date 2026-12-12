@@ -3,6 +3,8 @@
 Commands and config from our guide: **[How to Install Proxmox VE 9.3: Step-by-Step Guide for Beginners](https://techbytes.cloud/install-proxmox-ve/)**.
 The guide explains when and why to run each one. Read it before running anything on a production system.
 
+**Video walkthrough:** [watch this guide on YouTube](https://www.youtube.com/watch?v=FqGotnm6lHQ)
+
 ## Step 2: Download Proxmox VE 9.3 and make a bootable USB
 
 ```powershell
@@ -82,3 +84,5 @@ pct enter 101    # open a shell inside container 101
 
 ---
 Source: [https://techbytes.cloud/install-proxmox-ve/](https://techbytes.cloud/install-proxmox-ve/) - TechBytes, tested IT how-tos.
+
+New how-to videos every week: [subscribe to TechBytes on YouTube](https://www.youtube.com/@techbytes-cloud?sub_confirmation=1).

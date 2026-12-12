@@ -3,6 +3,8 @@
 Commands and config from our guide: **[Apache Post-Quantum TLS: Enable and Test X25519MLKEM768 (Ubuntu 26.04)](https://techbytes.cloud/apache-post-quantum-tls/)**.
 The guide explains when and why to run each one. Read it before running anything on a production system.
 
+**Video walkthrough:** [watch this guide on YouTube](https://www.youtube.com/watch?v=YoPhajTkehE)
+
 ## What you need
 
 ```bash
@@ -65,3 +67,5 @@ tlsgroup -groups X25519MLKEM768
 
 ---
 Source: [https://techbytes.cloud/apache-post-quantum-tls/](https://techbytes.cloud/apache-post-quantum-tls/) - TechBytes, tested IT how-tos.
+
+New how-to videos every week: [subscribe to TechBytes on YouTube](https://www.youtube.com/@techbytes-cloud?sub_confirmation=1).

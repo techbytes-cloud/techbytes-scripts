@@ -20,3 +20,5 @@ netsh int ip reset
 
 ---
 Source: [https://techbytes.cloud/dns-server-not-responding-fix/](https://techbytes.cloud/dns-server-not-responding-fix/) - TechBytes, tested IT how-tos.
+
+New how-to videos every week: [subscribe to TechBytes on YouTube](https://www.youtube.com/@techbytes-cloud?sub_confirmation=1).

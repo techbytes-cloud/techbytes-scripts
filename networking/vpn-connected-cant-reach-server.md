@@ -38,3 +38,5 @@ ping 10.20.0.5 -f -l 1300
 
 ---
 Source: [https://techbytes.cloud/vpn-connected-cant-reach-server/](https://techbytes.cloud/vpn-connected-cant-reach-server/) - TechBytes, tested IT how-tos.
+
+New how-to videos every week: [subscribe to TechBytes on YouTube](https://www.youtube.com/@techbytes-cloud?sub_confirmation=1).

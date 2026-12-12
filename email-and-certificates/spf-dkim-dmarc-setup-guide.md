@@ -3,6 +3,8 @@
 Commands and config from our guide: **[SPF, DKIM and DMARC Explained: A Step-by-Step Setup Guide](https://techbytes.cloud/spf-dkim-dmarc-setup-guide/)**.
 The guide explains when and why to run each one. Read it before running anything on a production system.
 
+**Video walkthrough:** [watch this guide on YouTube](https://www.youtube.com/watch?v=-C9XAh0AOPM)
+
 ## Step 2: Create an SPF record
 
 ```text
@@ -42,3 +44,5 @@ DMARC: v=DMARC1; p=reject;
 
 ---
 Source: [https://techbytes.cloud/spf-dkim-dmarc-setup-guide/](https://techbytes.cloud/spf-dkim-dmarc-setup-guide/) - TechBytes, tested IT how-tos.
+
+New how-to videos every week: [subscribe to TechBytes on YouTube](https://www.youtube.com/@techbytes-cloud?sub_confirmation=1).
