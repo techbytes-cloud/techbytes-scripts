@@ -7,11 +7,12 @@ Each file follows the order of its guide and links back to it. Read the guide be
 
 - [Email authentication and certificates](email-and-certificates/) (2 guides)
 - [Ubuntu Server and Linux](linux/) (2 guides)
+- [Other guides](misc/) (1 guide)
 - [Networking](networking/) (4 guides)
 - [Proxmox VE](proxmox/) (1 guide)
 - [Web servers (nginx, Apache)](web-servers/) (2 guides)
 - [Windows and Microsoft 365](windows-and-m365/) (4 guides)
-- [Windows Server and Active Directory](windows-server/) (5 guides)
+- [Windows Server and Active Directory](windows-server/) (7 guides)
 
 Video walkthroughs of these guides: [youtube.com/@techbytes-cloud](https://www.youtube.com/@techbytes-cloud). [Subscribe](https://www.youtube.com/@techbytes-cloud?sub_confirmation=1) for a new tested how-to every week.
 
