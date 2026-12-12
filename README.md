@@ -1,2 +1,18 @@
-# techbytes-scripts
-Scripts and config files from the TechBytes guides (techbytes.cloud).
+# TechBytes scripts
+
+Commands and config files from the tested IT how-to guides on [techbytes.cloud](https://techbytes.cloud):
+Proxmox VE, Ubuntu Server, Windows Server, Microsoft 365 fixes and security hardening.
+
+Each file follows the order of its guide and links back to it. Read the guide before running anything on a production system.
+
+- [Email authentication and certificates](email-and-certificates/) (2 guides)
+- [Ubuntu Server and Linux](linux/) (2 guides)
+- [Networking](networking/) (4 guides)
+- [Proxmox VE](proxmox/) (1 guide)
+- [Web servers (nginx, Apache)](web-servers/) (2 guides)
+- [Windows and Microsoft 365](windows-and-m365/) (4 guides)
+- [Windows Server and Active Directory](windows-server/) (5 guides)
+
+Video walkthroughs: [youtube.com/@techbytes-cloud](https://www.youtube.com/@techbytes-cloud)
+
+Licence: MIT (see LICENSE).
