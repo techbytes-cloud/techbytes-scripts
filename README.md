@@ -9,7 +9,7 @@ Each file follows the order of its guide and links back to it. Read the guide be
 - [Ubuntu Server and Linux](linux/) (2 guides)
 - [Other guides](misc/) (2 guides)
 - [Networking](networking/) (4 guides)
-- [Proxmox VE](proxmox/) (1 guide)
+- [Proxmox VE](proxmox/) (2 guides)
 - [Web servers (nginx, Apache)](web-servers/) (2 guides)
 - [Windows and Microsoft 365](windows-and-m365/) (4 guides)
 - [Windows Server and Active Directory](windows-server/) (7 guides)
