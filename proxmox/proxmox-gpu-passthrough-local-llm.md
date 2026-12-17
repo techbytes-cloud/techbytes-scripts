@@ -3,6 +3,8 @@
 Commands and config from our guide: **[Proxmox GPU Passthrough for Local LLMs: Run Ollama on an NVIDIA GPU (Step by Step)](https://techbytes.cloud/proxmox-gpu-passthrough-local-llm/)**.
 The guide explains when and why to run each one. Read it before running anything on a production system.
 
+**Video walkthrough:** [watch this guide on YouTube](https://www.youtube.com/watch?v=lbEtKVJFgrY)
+
 ## Step 2: Turn on the IOMMU
 
 ```text

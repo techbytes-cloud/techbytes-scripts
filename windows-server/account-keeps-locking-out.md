@@ -3,6 +3,8 @@
 Commands and config from our guide: **[Active Directory Account Keeps Locking Out? How to Find the Cause](https://techbytes.cloud/account-keeps-locking-out/)**.
 The guide explains when and why to run each one. Read it before running anything on a production system.
 
+**Video walkthrough:** [watch this guide on YouTube](https://www.youtube.com/watch?v=8W0TF-vNR0M)
+
 ## Step 1: Find where the lockout happens
 
 ```powershell
