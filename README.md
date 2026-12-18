@@ -8,7 +8,7 @@ Each file follows the order of its guide and links back to it. Read the guide be
 - [Email authentication and certificates](email-and-certificates/) (2 guides)
 - [Ubuntu Server and Linux](linux/) (2 guides)
 - [Other guides](misc/) (2 guides)
-- [Networking](networking/) (4 guides)
+- [Networking](networking/) (5 guides)
 - [Proxmox VE](proxmox/) (2 guides)
 - [Web servers (nginx, Apache)](web-servers/) (2 guides)
 - [Windows and Microsoft 365](windows-and-m365/) (4 guides)
