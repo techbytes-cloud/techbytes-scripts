@@ -3,6 +3,8 @@
 Commands and config from our guide: **[DNS Explained: How Domain Names Work, Record Types and DNS Security](https://techbytes.cloud/dns-explained/)**.
 The guide explains when and why to run each one. Read it before running anything on a production system.
 
+**Video walkthrough:** [watch this guide on YouTube](https://www.youtube.com/watch?v=GZIGSmzh0R8)
+
 ## DNS commands
 
 ```cmd
